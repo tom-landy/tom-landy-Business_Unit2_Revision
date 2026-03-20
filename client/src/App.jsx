@@ -31,7 +31,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>Business Studies Unit 2 Revision &mdash; Good luck in your exam!</p>
+        <p>Unit 2: Developing a Marketing Campaign &mdash; Good luck in your exam!</p>
       </footer>
     </div>
   );

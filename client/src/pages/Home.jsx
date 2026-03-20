@@ -3,12 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import './Home.css';
 
 const TOPIC_ICONS = {
-  'Growing the Business': '📈',
-  'Organisational Structures': '🏢',
-  'Human Resources': '👥',
-  'Marketing': '📣',
-  'Finance': '💰',
-  'Influences on Business': '🌍',
+  'Market Research': '🔍',
+  'Target Market & Segmentation': '🎯',
+  'Marketing Objectives': '📋',
+  'The Promotional Mix': '📣',
+  'Digital Marketing': '💻',
+  'Branding': '🏷️',
+  'Campaign Planning & Budget': '📅',
+  'Measuring Campaign Effectiveness': '📊',
 };
 
 export default function Home() {
@@ -30,9 +32,9 @@ export default function Home() {
   return (
     <div className="home">
       <section className="hero">
-        <h1>Business Unit 2 Revision</h1>
+        <h1>Developing a Marketing Campaign</h1>
         <p className="subtitle">
-          Test your knowledge, track your progress, and ace your exam.
+          Business Unit 2 Revision &mdash; test your knowledge and ace your exam.
         </p>
         <button className="btn btn-primary btn-large" onClick={() => startQuiz()}>
           Start Full Quiz (All Topics)
@@ -62,8 +64,10 @@ export default function Home() {
         <ul className="tips-list">
           <li>Read each question carefully — look for command words like <strong>explain</strong>, <strong>analyse</strong>, and <strong>evaluate</strong>.</li>
           <li>Use the <strong>PEEL</strong> structure for longer answers: Point, Evidence, Explain, Link.</li>
-          <li>Always try to use <strong>business context</strong> in your answers — refer to the case study.</li>
-          <li>Learn key formulas: <strong>Gross Profit = Revenue − COGS</strong>, <strong>Break-even = Fixed Costs ÷ Contribution</strong>.</li>
+          <li>Always justify <strong>why</strong> a promotional method suits the target market — don't just name it.</li>
+          <li>Know the difference between <strong>primary and secondary</strong> research, and <strong>qualitative vs quantitative</strong>.</li>
+          <li>Remember <strong>SMART objectives</strong> — examiners love checking you can apply this.</li>
+          <li>When evaluating a campaign, always consider <strong>ROI, KPIs, and conversion rate</strong>.</li>
           <li>Review past papers and mark schemes to understand what examiners expect.</li>
         </ul>
       </section>

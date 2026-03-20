@@ -1,327 +1,392 @@
 [
   {
     "id": 1,
-    "topic": "Growing the Business",
-    "question": "What is organic (internal) growth?",
+    "topic": "Market Research",
+    "question": "What is the difference between primary and secondary market research?",
     "options": [
-      "When a business grows by merging with another company",
-      "When a business expands using its own resources and retained profits",
-      "When a business grows by acquiring a competitor",
-      "When a business sells shares on the stock market"
-    ],
-    "answer": 1,
-    "explanation": "Organic growth means a business expands from within — using its own resources, retained profits, and reinvestment rather than merging or acquiring other businesses."
-  },
-  {
-    "id": 2,
-    "topic": "Growing the Business",
-    "question": "Which of the following is an example of external growth?",
-    "options": [
-      "Hiring more staff",
-      "Opening a new branch",
-      "Merging with a competitor",
-      "Launching a new product line"
-    ],
-    "answer": 2,
-    "explanation": "External growth occurs when a business expands by merging with or acquiring another business, rather than growing through its own internal efforts."
-  },
-  {
-    "id": 3,
-    "topic": "Growing the Business",
-    "question": "What is a franchise?",
-    "options": [
-      "A business owned by shareholders on the stock market",
-      "A licence to operate a business using another company's brand and model",
-      "A type of limited company with multiple directors",
-      "A government-owned public sector organisation"
-    ],
-    "answer": 1,
-    "explanation": "A franchise is a business arrangement where a franchisee pays to use a franchisor's brand, products, and business model. Examples include McDonald's and Subway."
-  },
-  {
-    "id": 4,
-    "topic": "Growing the Business",
-    "question": "What does 'going global' mean for a business?",
-    "options": [
-      "Selling products only within the UK",
-      "Expanding operations and selling products internationally",
-      "Becoming a public limited company",
-      "Merging with a local competitor"
-    ],
-    "answer": 1,
-    "explanation": "Going global means a business operates and sells its products or services in multiple countries around the world, beyond its domestic market."
-  },
-  {
-    "id": 5,
-    "topic": "Growing the Business",
-    "question": "Which of the following is a benefit of becoming a public limited company (PLC)?",
-    "options": [
-      "The owner retains full control of the business",
-      "The business can raise large amounts of capital by selling shares",
-      "There is no legal requirement to publish accounts",
-      "The business has unlimited liability"
-    ],
-    "answer": 1,
-    "explanation": "PLCs can sell shares to the public on the stock market, allowing them to raise significant capital for growth and expansion."
-  },
-  {
-    "id": 6,
-    "topic": "Organisational Structures",
-    "question": "What is a 'hierarchical' organisational structure?",
-    "options": [
-      "A flat structure with few management levels",
-      "A structure with many layers of management in a pyramid shape",
-      "A structure where all employees have equal authority",
-      "A structure with no clear chain of command"
-    ],
-    "answer": 1,
-    "explanation": "A hierarchical structure has multiple levels of management arranged in a pyramid. Those at the top have the most authority and responsibility, with levels narrowing towards the top."
-  },
-  {
-    "id": 7,
-    "topic": "Organisational Structures",
-    "question": "What is 'delegation' in a business context?",
-    "options": [
-      "When a business reduces its workforce",
-      "When authority and tasks are passed down to lower-level employees",
-      "When a manager takes on more responsibilities",
-      "When a business outsources work to another company"
-    ],
-    "answer": 1,
-    "explanation": "Delegation means passing responsibility and authority for tasks to subordinates. It frees up managers to focus on more strategic decisions."
-  },
-  {
-    "id": 8,
-    "topic": "Organisational Structures",
-    "question": "What is the 'span of control'?",
-    "options": [
-      "The range of products a business sells",
-      "The number of employees a manager is directly responsible for",
-      "The distance between head office and branches",
-      "The number of managers in a business"
-    ],
-    "answer": 1,
-    "explanation": "Span of control refers to the number of subordinates that a manager directly supervises. A wide span means managing many people; a narrow span means managing fewer."
-  },
-  {
-    "id": 9,
-    "topic": "Organisational Structures",
-    "question": "What is the difference between centralisation and decentralisation?",
-    "options": [
-      "Centralisation gives more power to junior staff; decentralisation keeps it at the top",
-      "Centralisation keeps decision-making at the top; decentralisation spreads it across the business",
-      "Centralisation is only used in small businesses; decentralisation in large ones",
+      "Primary research is cheaper; secondary research is more accurate",
+      "Primary research is new data collected first-hand; secondary research uses existing data",
+      "Primary research uses published statistics; secondary research uses surveys",
       "There is no significant difference between the two"
     ],
     "answer": 1,
-    "explanation": "In a centralised structure, key decisions are made by senior management. In a decentralised structure, decision-making authority is spread to lower levels of the organisation."
+    "explanation": "Primary research involves collecting new, original data directly (e.g. surveys, interviews, focus groups). Secondary research uses data that already exists, such as government reports, industry publications, or competitor analysis."
+  },
+  {
+    "id": 2,
+    "topic": "Market Research",
+    "question": "Which of the following is an example of qualitative market research?",
+    "options": [
+      "An online survey with rating scales from 1–10",
+      "Sales figures from the last financial year",
+      "A focus group discussing opinions on a new product",
+      "A tally of how many customers visited a store"
+    ],
+    "answer": 2,
+    "explanation": "Qualitative research collects descriptive, non-numerical data about opinions, feelings, and motivations. Focus groups generate in-depth responses. Quantitative research, by contrast, produces numerical data."
+  },
+  {
+    "id": 3,
+    "topic": "Market Research",
+    "question": "Why is market research important when developing a marketing campaign?",
+    "options": [
+      "It guarantees that the campaign will be profitable",
+      "It helps the business understand its target audience and reduce the risk of campaign failure",
+      "It replaces the need for a marketing budget",
+      "It is only useful for large businesses with many competitors"
+    ],
+    "answer": 1,
+    "explanation": "Market research reduces risk by giving businesses insights into customer needs, preferences, and behaviours. This helps ensure the campaign is relevant, targeted, and more likely to succeed."
+  },
+  {
+    "id": 4,
+    "topic": "Market Research",
+    "question": "What is a questionnaire best suited for in market research?",
+    "options": [
+      "Gathering in-depth opinions from a small group",
+      "Collecting quantitative data from a large number of respondents",
+      "Observing customer behaviour in a store",
+      "Analysing competitors' marketing strategies"
+    ],
+    "answer": 1,
+    "explanation": "Questionnaires are ideal for collecting quantitative data quickly from many people. They are cost-effective and easy to analyse statistically, though they may miss deeper insights."
+  },
+  {
+    "id": 5,
+    "topic": "Market Research",
+    "question": "What does 'sampling' mean in the context of market research?",
+    "options": [
+      "Giving customers free samples of a product",
+      "Selecting a representative group from the target population to research",
+      "Testing a product before it goes to market",
+      "Reviewing a competitor's marketing campaign"
+    ],
+    "answer": 1,
+    "explanation": "Sampling means selecting a subset of the target population to represent the whole. It is used because researching every customer is impractical. The sample must be representative to produce reliable results."
+  },
+  {
+    "id": 6,
+    "topic": "Target Market & Segmentation",
+    "question": "What is market segmentation?",
+    "options": [
+      "Splitting the business into separate departments",
+      "Dividing a market into groups of customers with similar characteristics or needs",
+      "Setting different prices for different products",
+      "Targeting every possible customer with one message"
+    ],
+    "answer": 1,
+    "explanation": "Market segmentation divides the market into distinct groups (segments) based on shared characteristics. This allows a business to tailor its campaign to meet the specific needs of each segment more effectively."
+  },
+  {
+    "id": 7,
+    "topic": "Target Market & Segmentation",
+    "question": "Which of the following is an example of demographic segmentation?",
+    "options": [
+      "Targeting customers in a specific city or region",
+      "Targeting customers based on their lifestyle and values",
+      "Targeting customers aged 18–24 who are students",
+      "Targeting customers based on their purchasing frequency"
+    ],
+    "answer": 2,
+    "explanation": "Demographic segmentation uses characteristics such as age, gender, income, occupation, or education. Targeting 18–24 year-old students is demographic. Geographic targets location; psychographic targets lifestyle."
+  },
+  {
+    "id": 8,
+    "topic": "Target Market & Segmentation",
+    "question": "What is a 'target market'?",
+    "options": [
+      "The total number of people who could ever buy a product",
+      "The specific group of consumers a business aims its marketing campaign at",
+      "The price range a business sets for its products",
+      "The geographic area in which a business operates"
+    ],
+    "answer": 1,
+    "explanation": "A target market is the specific segment of consumers most likely to buy the product. Campaigns are designed to appeal directly to this group's needs, preferences, and behaviours."
+  },
+  {
+    "id": 9,
+    "topic": "Target Market & Segmentation",
+    "question": "Why is identifying a target market important when planning a campaign?",
+    "options": [
+      "It allows a business to spend its marketing budget more effectively by focusing on the most relevant audience",
+      "It means the business does not need to conduct any market research",
+      "It allows the business to charge higher prices",
+      "It guarantees all customers in that segment will make a purchase"
+    ],
+    "answer": 0,
+    "explanation": "Knowing your target market allows you to tailor the campaign message, choose appropriate channels, and allocate budget efficiently — increasing the likelihood of engaging the right people and achieving a return on investment."
   },
   {
     "id": 10,
-    "topic": "Human Resources",
-    "question": "What is the purpose of a job description?",
+    "topic": "Marketing Objectives",
+    "question": "What does it mean for a marketing objective to be 'SMART'?",
     "options": [
-      "To advertise a vacancy to external candidates",
-      "To outline the duties, responsibilities and requirements of a job role",
-      "To assess an employee's performance at work",
-      "To set the salary and benefits for a job role"
+      "Simple, Measurable, Achievable, Relevant, Timed",
+      "Specific, Measurable, Achievable, Relevant, Time-bound",
+      "Strategic, Marketing-focused, Actionable, Realistic, Targeted",
+      "Specific, Motivated, Accurate, Reliable, Tracked"
     ],
     "answer": 1,
-    "explanation": "A job description details the role's duties, responsibilities, working conditions, and requirements. It helps both the employer and applicants understand what the job entails."
+    "explanation": "SMART objectives are Specific (clear and focused), Measurable (can be tracked), Achievable (realistic), Relevant (linked to business goals), and Time-bound (with a deadline). This makes objectives clear and actionable."
   },
   {
     "id": 11,
-    "topic": "Human Resources",
-    "question": "What is the difference between internal and external recruitment?",
+    "topic": "Marketing Objectives",
+    "question": "Which of the following is a SMART marketing objective?",
     "options": [
-      "Internal recruitment is cheaper; external is always better",
-      "Internal recruitment fills vacancies from within the business; external recruits from outside",
-      "Internal recruitment only applies to senior roles; external to junior roles",
-      "There is no difference — both use the same process"
+      "Increase brand awareness",
+      "Sell more products",
+      "Increase social media followers by 20% within 3 months",
+      "Improve customer satisfaction"
     ],
-    "answer": 1,
-    "explanation": "Internal recruitment promotes or transfers existing employees. External recruitment advertises the vacancy publicly to attract new candidates from outside the business."
+    "answer": 2,
+    "explanation": "Increasing social media followers by 20% within 3 months is specific (followers), measurable (20%), achievable, relevant to campaign goals, and time-bound (3 months). The other options lack specificity and timescales."
   },
   {
     "id": 12,
-    "topic": "Human Resources",
-    "question": "What is 'on-the-job training'?",
+    "topic": "Marketing Objectives",
+    "question": "Why is it important to set clear marketing objectives before launching a campaign?",
     "options": [
-      "Training that takes place at an external college or training centre",
-      "Training where the employee learns while doing their job in the workplace",
-      "A formal qualification recognised across the industry",
-      "Training delivered online through e-learning modules"
+      "They ensure the campaign will go viral on social media",
+      "They provide direction, help allocate resources, and allow success to be measured",
+      "They remove the need for a marketing budget",
+      "They guarantee the campaign will reach the target market"
     ],
     "answer": 1,
-    "explanation": "On-the-job training means employees learn skills while performing their actual role, often by working alongside experienced colleagues. It's cost-effective and role-specific."
+    "explanation": "Clear objectives give the campaign focus and direction. They allow the business to plan resources appropriately and measure whether the campaign has been successful once it is completed."
   },
   {
     "id": 13,
-    "topic": "Human Resources",
-    "question": "Which of the following is a financial method of motivating employees?",
+    "topic": "The Promotional Mix",
+    "question": "What is the 'promotional mix'?",
     "options": [
-      "Offering flexible working hours",
-      "Providing opportunities for promotion",
-      "Paying a performance-related bonus",
-      "Giving employees more responsibility"
+      "The combination of prices used across a product range",
+      "The different channels and methods a business uses to communicate with its target market",
+      "The balance between online and print advertising",
+      "The total marketing budget divided across different departments"
     ],
-    "answer": 2,
-    "explanation": "Financial motivation methods include wages, salaries, bonuses, commission, and profit-sharing. A performance-related bonus directly links pay to how well an employee performs."
+    "answer": 1,
+    "explanation": "The promotional mix is the combination of promotional tools a business uses to reach its target audience. These typically include advertising, sales promotion, public relations, personal selling, and direct marketing."
   },
   {
     "id": 14,
-    "topic": "Human Resources",
-    "question": "What does 'labour turnover' measure?",
+    "topic": "The Promotional Mix",
+    "question": "What is the difference between 'above the line' (ATL) and 'below the line' (BTL) promotion?",
     "options": [
-      "The total number of employees in a business",
-      "The rate at which employees leave and are replaced",
-      "The number of hours worked by all staff per week",
-      "The productivity of the workforce"
+      "ATL targets a mass audience through paid media; BTL uses targeted, direct methods",
+      "ATL is cheaper than BTL",
+      "ATL uses social media; BTL uses television advertising",
+      "There is no meaningful difference between them"
     ],
-    "answer": 1,
-    "explanation": "Labour turnover measures the proportion of staff who leave a business over a given period. High turnover can be costly and disruptive; low turnover suggests a stable, satisfied workforce."
+    "answer": 0,
+    "explanation": "ATL promotion (e.g. TV, radio, billboard ads) reaches a wide, mass audience. BTL promotion (e.g. email marketing, loyalty schemes, in-store promotions) is more targeted and direct. Many campaigns use a mix of both."
   },
   {
     "id": 15,
-    "topic": "Marketing",
-    "question": "What is market segmentation?",
+    "topic": "The Promotional Mix",
+    "question": "Which promotional method involves a business paying for space in media such as TV, radio, or newspapers?",
     "options": [
-      "Splitting a market into groups of customers with similar needs or characteristics",
-      "The total value of all sales in a market",
-      "Dividing a business into separate departments",
-      "Reducing prices to attract a larger customer base"
+      "Public relations (PR)",
+      "Personal selling",
+      "Advertising",
+      "Sales promotion"
     ],
-    "answer": 0,
-    "explanation": "Market segmentation divides the overall market into smaller groups (segments) of consumers who share similar characteristics, needs, or behaviours, allowing businesses to target them more effectively."
+    "answer": 2,
+    "explanation": "Advertising involves paying for space or airtime to promote products or services. It reaches large audiences but can be expensive. PR, by contrast, aims to generate positive media coverage without directly paying for it."
   },
   {
     "id": 16,
-    "topic": "Marketing",
-    "question": "What does the 'marketing mix' refer to?",
+    "topic": "The Promotional Mix",
+    "question": "What is a 'sales promotion' and give an example?",
     "options": [
-      "The combination of advertising methods used by a business",
-      "The 4Ps: Product, Price, Place, and Promotion",
-      "The balance between online and offline marketing",
-      "The budget allocated to marketing activities"
+      "A long-term strategy to build brand loyalty through advertising",
+      "A short-term incentive to encourage immediate purchase, e.g. buy one get one free",
+      "Hiring extra sales staff to increase revenue",
+      "Sponsoring a public event to raise brand awareness"
     ],
     "answer": 1,
-    "explanation": "The marketing mix (4Ps) is a framework businesses use to plan their marketing strategy: Product (what you sell), Price (what you charge), Place (where you sell it), and Promotion (how you tell people about it)."
+    "explanation": "Sales promotions are short-term tactics designed to boost sales quickly. Examples include BOGOF offers, discount codes, competitions, and free samples. They create urgency and incentivise purchase."
   },
   {
     "id": 17,
-    "topic": "Marketing",
-    "question": "What is 'price skimming' as a pricing strategy?",
+    "topic": "Digital Marketing",
+    "question": "What is 'social media marketing'?",
     "options": [
-      "Setting a very low price to gain market share quickly",
-      "Setting a high price initially, then lowering it over time",
-      "Setting prices to match competitors exactly",
-      "Offering discounts to loyal customers"
+      "Placing adverts in local newspapers and magazines",
+      "Using social media platforms to promote products, engage with customers, and build brand awareness",
+      "Sending promotional emails directly to customers",
+      "Paying celebrities to endorse products on television"
     ],
     "answer": 1,
-    "explanation": "Price skimming involves launching a product at a high price to maximise revenue from early adopters, then gradually reducing the price over time to attract more price-sensitive customers."
+    "explanation": "Social media marketing uses platforms such as Instagram, TikTok, Facebook, and X (Twitter) to promote products, engage directly with customers, and build a brand community — often at a lower cost than traditional advertising."
   },
   {
     "id": 18,
-    "topic": "Marketing",
-    "question": "What is the purpose of promotion in the marketing mix?",
+    "topic": "Digital Marketing",
+    "question": "What is an 'influencer' in digital marketing?",
     "options": [
-      "To reduce the cost of production",
-      "To communicate information about a product to customers and encourage them to buy",
-      "To decide where a product will be sold",
-      "To determine the quality level of a product"
+      "A senior marketing manager within a business",
+      "A person with a large online following who promotes products to their audience",
+      "A type of targeted online advertisement",
+      "A tool used to measure campaign performance"
     ],
     "answer": 1,
-    "explanation": "Promotion involves all activities that communicate a product's benefits to the target audience. This includes advertising, sales promotions, social media, PR, and personal selling."
+    "explanation": "An influencer is an individual (e.g. a YouTuber, TikToker, or Instagram personality) with an established online audience. Businesses pay influencers to promote their products, leveraging the trust and reach the influencer has with their followers."
   },
   {
     "id": 19,
-    "topic": "Finance",
-    "question": "What is the difference between a cash flow forecast and a profit and loss account?",
+    "topic": "Digital Marketing",
+    "question": "What does 'SEO' stand for and why is it relevant to a marketing campaign?",
     "options": [
-      "A cash flow forecast shows future expected cash movements; a P&L shows revenue and costs over a period",
-      "A cash flow forecast is only used by large companies; a P&L by small businesses",
-      "A cash flow forecast shows profit; a P&L shows cash in the bank",
-      "There is no difference — they show the same information"
+      "Social Engagement Optimisation — improving likes and shares",
+      "Search Engine Optimisation — improving a website's visibility in search engine results",
+      "Sales and Email Outreach — a digital direct marketing method",
+      "Sponsored Entry Offer — a type of paid search advertising"
     ],
-    "answer": 0,
-    "explanation": "A cash flow forecast predicts future cash inflows and outflows. A profit and loss account records actual revenues and costs to show whether the business made a profit or loss over a period."
+    "answer": 1,
+    "explanation": "SEO (Search Engine Optimisation) involves improving a website's content and structure so it ranks higher in search results like Google. Good SEO increases organic (unpaid) traffic to a campaign's landing page."
   },
   {
     "id": 20,
-    "topic": "Finance",
-    "question": "What is 'gross profit'?",
+    "topic": "Digital Marketing",
+    "question": "What is the advantage of using email marketing in a campaign?",
     "options": [
-      "Total revenue minus all business expenses",
-      "Total revenue minus the cost of goods sold",
-      "The total amount of money received from sales",
-      "Profit after tax has been deducted"
+      "It reaches the widest possible audience regardless of demographics",
+      "It is highly targeted, cost-effective, and results are easy to track",
+      "It is the most creative form of digital promotion",
+      "It does not require customer consent under data protection laws"
     ],
     "answer": 1,
-    "explanation": "Gross profit = Revenue − Cost of Goods Sold (COGS). It shows how much profit is made before deducting operating expenses like rent, wages, and marketing."
+    "explanation": "Email marketing allows businesses to send personalised messages directly to an existing customer base. It is cost-effective, measurable (open rates, click-through rates), and can be highly targeted — though it does require customer consent under GDPR."
   },
   {
     "id": 21,
-    "topic": "Finance",
-    "question": "What does 'break-even' mean for a business?",
+    "topic": "Branding",
+    "question": "What is a 'Unique Selling Point' (USP)?",
     "options": [
-      "When the business makes its highest profit",
-      "When total revenue equals total costs — the business makes neither profit nor loss",
-      "When the business has paid off all its debts",
-      "When a business sells the minimum number of units required by law"
+      "The lowest price a business is willing to accept for a product",
+      "The feature or benefit that makes a product or brand stand out from competitors",
+      "A legal requirement for all advertising campaigns",
+      "The total number of products in a business's range"
     ],
     "answer": 1,
-    "explanation": "The break-even point is where total revenue equals total costs. At this point the business makes no profit or loss. Selling more than the break-even quantity generates profit."
+    "explanation": "A USP is what makes a product or brand distinctive and better than the competition in the eyes of the target market. It is central to campaign messaging — giving customers a clear reason to choose that brand."
   },
   {
     "id": 22,
-    "topic": "Finance",
-    "question": "What is the formula for break-even output?",
+    "topic": "Branding",
+    "question": "Why is consistent branding important in a marketing campaign?",
     "options": [
-      "Fixed Costs ÷ (Selling Price − Variable Cost per unit)",
-      "Total Revenue ÷ Total Costs",
-      "Selling Price × Number of Units Sold",
-      "Variable Costs ÷ Fixed Costs"
+      "It reduces the need for market research",
+      "It builds recognition and trust, making the campaign more memorable and effective",
+      "It allows a business to use a wider range of promotional channels",
+      "It is a legal requirement under advertising standards"
     ],
-    "answer": 0,
-    "explanation": "Break-even output = Fixed Costs ÷ Contribution per unit, where Contribution per unit = Selling Price − Variable Cost per unit."
+    "answer": 1,
+    "explanation": "Consistent use of logos, colours, tone of voice, and messaging across all campaign materials builds brand recognition. Consumers are more likely to trust and remember a brand that presents itself consistently."
   },
   {
     "id": 23,
-    "topic": "Influences on Business",
-    "question": "How can a rise in interest rates affect businesses?",
+    "topic": "Campaign Planning & Budget",
+    "question": "What is a marketing budget?",
     "options": [
-      "It makes borrowing cheaper, encouraging investment",
-      "It increases the cost of borrowing, which can reduce investment and consumer spending",
-      "It has no effect on business activity",
-      "It automatically increases consumer confidence"
+      "The profit a business expects to make from a campaign",
+      "The total amount of money allocated to planning and running a marketing campaign",
+      "The cost of manufacturing the products being advertised",
+      "The minimum revenue a campaign must generate to be approved"
     ],
     "answer": 1,
-    "explanation": "Higher interest rates increase the cost of loans for businesses and consumers. Businesses may delay investment; consumers may spend less, reducing demand for products and services."
+    "explanation": "A marketing budget sets out how much money is available to spend on the campaign and how it will be distributed across different promotional activities. It ensures spending is controlled and resources are prioritised effectively."
   },
   {
     "id": 24,
-    "topic": "Influences on Business",
-    "question": "What is the impact of high unemployment on a business?",
+    "topic": "Campaign Planning & Budget",
+    "question": "What is a 'Gantt chart' used for in campaign planning?",
     "options": [
-      "Wages tend to rise because workers have more bargaining power",
-      "Businesses may find it easier to recruit staff and may be able to pay lower wages",
-      "Consumer spending always increases during high unemployment",
-      "All businesses benefit equally from high unemployment"
+      "Displaying the financial performance of a campaign",
+      "Showing the timeline of campaign tasks and when each activity should take place",
+      "Measuring the reach of a campaign across different channels",
+      "Comparing the costs of different promotional methods"
     ],
     "answer": 1,
-    "explanation": "High unemployment means more people are looking for work. Businesses can often recruit more easily and may pay lower wages due to reduced worker bargaining power. However, consumer spending typically falls."
+    "explanation": "A Gantt chart is a visual planning tool that shows tasks on a timeline, making it clear when each activity starts and ends. It helps campaign managers coordinate activities, meet deadlines, and spot potential scheduling conflicts."
   },
   {
     "id": 25,
-    "topic": "Influences on Business",
-    "question": "What is 'consumer confidence' and why does it matter to businesses?",
+    "topic": "Campaign Planning & Budget",
+    "question": "Why is it important to consider legal and ethical factors when planning a marketing campaign?",
     "options": [
-      "How confident businesses are about future profits",
-      "How optimistic consumers feel about the economy, affecting their willingness to spend",
-      "The level of trust consumers have in a specific brand",
-      "A government measure of how many people are employed"
+      "Legal rules only apply to campaigns targeting children",
+      "Campaigns must comply with advertising standards and laws to avoid complaints, fines, or reputational damage",
+      "Ethical considerations are optional and do not affect campaign success",
+      "Only businesses selling financial products need to follow advertising regulations"
     ],
     "answer": 1,
-    "explanation": "Consumer confidence reflects how optimistic people feel about their financial future. High confidence leads to more spending, boosting business revenue. Low confidence causes people to save rather than spend, reducing demand."
+    "explanation": "Campaigns must follow regulations set by bodies like the ASA (Advertising Standards Authority) and comply with laws such as GDPR. Misleading or offensive advertising can result in complaints, legal action, and serious damage to brand reputation."
+  },
+  {
+    "id": 26,
+    "topic": "Measuring Campaign Effectiveness",
+    "question": "What does 'ROI' stand for and why is it used to evaluate a campaign?",
+    "options": [
+      "Rate of Interest — used to calculate borrowing costs",
+      "Return on Investment — measures the profit generated relative to the campaign's cost",
+      "Reach of Impact — measures how many people saw the campaign",
+      "Revenue over Income — compares sales before and after a campaign"
+    ],
+    "answer": 1,
+    "explanation": "ROI (Return on Investment) shows how much profit a campaign generated compared to how much it cost. A positive ROI means the campaign made more than it cost. It is a key metric for judging whether a campaign was worth running."
+  },
+  {
+    "id": 27,
+    "topic": "Measuring Campaign Effectiveness",
+    "question": "Which of the following is a Key Performance Indicator (KPI) for a social media campaign?",
+    "options": [
+      "The number of employees involved in creating the campaign",
+      "The cost of raw materials used in production",
+      "The engagement rate (likes, shares, comments) on campaign posts",
+      "The number of products in the range being advertised"
+    ],
+    "answer": 2,
+    "explanation": "KPIs are measurable values that show how well a campaign is performing against its objectives. For social media, relevant KPIs include engagement rate, follower growth, reach, impressions, and click-through rate."
+  },
+  {
+    "id": 28,
+    "topic": "Measuring Campaign Effectiveness",
+    "question": "What does 'conversion rate' measure in a marketing campaign?",
+    "options": [
+      "The percentage of the marketing budget that was spent",
+      "The proportion of people who saw the campaign and then made a purchase or took a desired action",
+      "The number of people who unsubscribed from an email list",
+      "The ratio of online sales to in-store sales"
+    ],
+    "answer": 1,
+    "explanation": "Conversion rate measures how many people who were exposed to the campaign actually completed the desired action — such as making a purchase, signing up, or filling in a form. A higher conversion rate indicates a more effective campaign."
+  },
+  {
+    "id": 29,
+    "topic": "Measuring Campaign Effectiveness",
+    "question": "Why is it important to review a campaign's performance after it has ended?",
+    "options": [
+      "To decide whether to reduce the product price permanently",
+      "To understand what worked and what didn't, so future campaigns can be improved",
+      "To satisfy legal requirements from the ASA",
+      "To increase the marketing budget for the next financial year"
+    ],
+    "answer": 1,
+    "explanation": "Post-campaign evaluation compares actual results against the objectives set at the start. It identifies strengths to build on and weaknesses to address, making future campaigns more effective and efficient."
+  },
+  {
+    "id": 30,
+    "topic": "The Promotional Mix",
+    "question": "What is 'public relations' (PR) and how does it support a campaign?",
+    "options": [
+      "Paying for advertising space in national newspapers",
+      "Managing a business's reputation and generating positive media coverage, often without direct payment",
+      "Offering customers discount vouchers to encourage repeat purchases",
+      "Hiring staff to speak directly with customers in store"
+    ],
+    "answer": 1,
+    "explanation": "PR involves building and maintaining a positive public image through press releases, events, sponsorships, and media relationships. Good PR can generate coverage that reaches a wide audience at little direct cost, complementing paid advertising."
   }
 ]
