@@ -1,0 +1,16 @@
+{
+  "name": "business-unit2-revision",
+  "version": "1.0.0",
+  "description": "Business Unit 2 Revision & Quiz App",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd client && npm install && npm run build",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

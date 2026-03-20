@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "topic": "Growing the Business",
+    "question": "What is organic (internal) growth?",
+    "options": [
+      "When a business grows by merging with another company",
+      "When a business expands using its own resources and retained profits",
+      "When a business grows by acquiring a competitor",
+      "When a business sells shares on the stock market"
+    ],
+    "answer": 1,
+    "explanation": "Organic growth means a business expands from within — using its own resources, retained profits, and reinvestment rather than merging or acquiring other businesses."
+  },
+  {
+    "id": 2,
+    "topic": "Growing the Business",
+    "question": "Which of the following is an example of external growth?",
+    "options": [
+      "Hiring more staff",
+      "Opening a new branch",
+      "Merging with a competitor",
+      "Launching a new product line"
+    ],
+    "answer": 2,
+    "explanation": "External growth occurs when a business expands by merging with or acquiring another business, rather than growing through its own internal efforts."
+  },
+  {
+    "id": 3,
+    "topic": "Growing the Business",
+    "question": "What is a franchise?",
+    "options": [
+      "A business owned by shareholders on the stock market",
+      "A licence to operate a business using another company's brand and model",
+      "A type of limited company with multiple directors",
+      "A government-owned public sector organisation"
+    ],
+    "answer": 1,
+    "explanation": "A franchise is a business arrangement where a franchisee pays to use a franchisor's brand, products, and business model. Examples include McDonald's and Subway."
+  },
+  {
+    "id": 4,
+    "topic": "Growing the Business",
+    "question": "What does 'going global' mean for a business?",
+    "options": [
+      "Selling products only within the UK",
+      "Expanding operations and selling products internationally",
+      "Becoming a public limited company",
+      "Merging with a local competitor"
+    ],
+    "answer": 1,
+    "explanation": "Going global means a business operates and sells its products or services in multiple countries around the world, beyond its domestic market."
+  },
+  {
+    "id": 5,
+    "topic": "Growing the Business",
+    "question": "Which of the following is a benefit of becoming a public limited company (PLC)?",
+    "options": [
+      "The owner retains full control of the business",
+      "The business can raise large amounts of capital by selling shares",
+      "There is no legal requirement to publish accounts",
+      "The business has unlimited liability"
+    ],
+    "answer": 1,
+    "explanation": "PLCs can sell shares to the public on the stock market, allowing them to raise significant capital for growth and expansion."
+  },
+  {
+    "id": 6,
+    "topic": "Organisational Structures",
+    "question": "What is a 'hierarchical' organisational structure?",
+    "options": [
+      "A flat structure with few management levels",
+      "A structure with many layers of management in a pyramid shape",
+      "A structure where all employees have equal authority",
+      "A structure with no clear chain of command"
+    ],
+    "answer": 1,
+    "explanation": "A hierarchical structure has multiple levels of management arranged in a pyramid. Those at the top have the most authority and responsibility, with levels narrowing towards the top."
+  },
+  {
+    "id": 7,
+    "topic": "Organisational Structures",
+    "question": "What is 'delegation' in a business context?",
+    "options": [
+      "When a business reduces its workforce",
+      "When authority and tasks are passed down to lower-level employees",
+      "When a manager takes on more responsibilities",
+      "When a business outsources work to another company"
+    ],
+    "answer": 1,
+    "explanation": "Delegation means passing responsibility and authority for tasks to subordinates. It frees up managers to focus on more strategic decisions."
+  },
+  {
+    "id": 8,
+    "topic": "Organisational Structures",
+    "question": "What is the 'span of control'?",
+    "options": [
+      "The range of products a business sells",
+      "The number of employees a manager is directly responsible for",
+      "The distance between head office and branches",
+      "The number of managers in a business"
+    ],
+    "answer": 1,
+    "explanation": "Span of control refers to the number of subordinates that a manager directly supervises. A wide span means managing many people; a narrow span means managing fewer."
+  },
+  {
+    "id": 9,
+    "topic": "Organisational Structures",
+    "question": "What is the difference between centralisation and decentralisation?",
+    "options": [
+      "Centralisation gives more power to junior staff; decentralisation keeps it at the top",
+      "Centralisation keeps decision-making at the top; decentralisation spreads it across the business",
+      "Centralisation is only used in small businesses; decentralisation in large ones",
+      "There is no significant difference between the two"
+    ],
+    "answer": 1,
+    "explanation": "In a centralised structure, key decisions are made by senior management. In a decentralised structure, decision-making authority is spread to lower levels of the organisation."
+  },
+  {
+    "id": 10,
+    "topic": "Human Resources",
+    "question": "What is the purpose of a job description?",
+    "options": [
+      "To advertise a vacancy to external candidates",
+      "To outline the duties, responsibilities and requirements of a job role",
+      "To assess an employee's performance at work",
+      "To set the salary and benefits for a job role"
+    ],
+    "answer": 1,
+    "explanation": "A job description details the role's duties, responsibilities, working conditions, and requirements. It helps both the employer and applicants understand what the job entails."
+  },
+  {
+    "id": 11,
+    "topic": "Human Resources",
+    "question": "What is the difference between internal and external recruitment?",
+    "options": [
+      "Internal recruitment is cheaper; external is always better",
+      "Internal recruitment fills vacancies from within the business; external recruits from outside",
+      "Internal recruitment only applies to senior roles; external to junior roles",
+      "There is no difference — both use the same process"
+    ],
+    "answer": 1,
+    "explanation": "Internal recruitment promotes or transfers existing employees. External recruitment advertises the vacancy publicly to attract new candidates from outside the business."
+  },
+  {
+    "id": 12,
+    "topic": "Human Resources",
+    "question": "What is 'on-the-job training'?",
+    "options": [
+      "Training that takes place at an external college or training centre",
+      "Training where the employee learns while doing their job in the workplace",
+      "A formal qualification recognised across the industry",
+      "Training delivered online through e-learning modules"
+    ],
+    "answer": 1,
+    "explanation": "On-the-job training means employees learn skills while performing their actual role, often by working alongside experienced colleagues. It's cost-effective and role-specific."
+  },
+  {
+    "id": 13,
+    "topic": "Human Resources",
+    "question": "Which of the following is a financial method of motivating employees?",
+    "options": [
+      "Offering flexible working hours",
+      "Providing opportunities for promotion",
+      "Paying a performance-related bonus",
+      "Giving employees more responsibility"
+    ],
+    "answer": 2,
+    "explanation": "Financial motivation methods include wages, salaries, bonuses, commission, and profit-sharing. A performance-related bonus directly links pay to how well an employee performs."
+  },
+  {
+    "id": 14,
+    "topic": "Human Resources",
+    "question": "What does 'labour turnover' measure?",
+    "options": [
+      "The total number of employees in a business",
+      "The rate at which employees leave and are replaced",
+      "The number of hours worked by all staff per week",
+      "The productivity of the workforce"
+    ],
+    "answer": 1,
+    "explanation": "Labour turnover measures the proportion of staff who leave a business over a given period. High turnover can be costly and disruptive; low turnover suggests a stable, satisfied workforce."
+  },
+  {
+    "id": 15,
+    "topic": "Marketing",
+    "question": "What is market segmentation?",
+    "options": [
+      "Splitting a market into groups of customers with similar needs or characteristics",
+      "The total value of all sales in a market",
+      "Dividing a business into separate departments",
+      "Reducing prices to attract a larger customer base"
+    ],
+    "answer": 0,
+    "explanation": "Market segmentation divides the overall market into smaller groups (segments) of consumers who share similar characteristics, needs, or behaviours, allowing businesses to target them more effectively."
+  },
+  {
+    "id": 16,
+    "topic": "Marketing",
+    "question": "What does the 'marketing mix' refer to?",
+    "options": [
+      "The combination of advertising methods used by a business",
+      "The 4Ps: Product, Price, Place, and Promotion",
+      "The balance between online and offline marketing",
+      "The budget allocated to marketing activities"
+    ],
+    "answer": 1,
+    "explanation": "The marketing mix (4Ps) is a framework businesses use to plan their marketing strategy: Product (what you sell), Price (what you charge), Place (where you sell it), and Promotion (how you tell people about it)."
+  },
+  {
+    "id": 17,
+    "topic": "Marketing",
+    "question": "What is 'price skimming' as a pricing strategy?",
+    "options": [
+      "Setting a very low price to gain market share quickly",
+      "Setting a high price initially, then lowering it over time",
+      "Setting prices to match competitors exactly",
+      "Offering discounts to loyal customers"
+    ],
+    "answer": 1,
+    "explanation": "Price skimming involves launching a product at a high price to maximise revenue from early adopters, then gradually reducing the price over time to attract more price-sensitive customers."
+  },
+  {
+    "id": 18,
+    "topic": "Marketing",
+    "question": "What is the purpose of promotion in the marketing mix?",
+    "options": [
+      "To reduce the cost of production",
+      "To communicate information about a product to customers and encourage them to buy",
+      "To decide where a product will be sold",
+      "To determine the quality level of a product"
+    ],
+    "answer": 1,
+    "explanation": "Promotion involves all activities that communicate a product's benefits to the target audience. This includes advertising, sales promotions, social media, PR, and personal selling."
+  },
+  {
+    "id": 19,
+    "topic": "Finance",
+    "question": "What is the difference between a cash flow forecast and a profit and loss account?",
+    "options": [
+      "A cash flow forecast shows future expected cash movements; a P&L shows revenue and costs over a period",
+      "A cash flow forecast is only used by large companies; a P&L by small businesses",
+      "A cash flow forecast shows profit; a P&L shows cash in the bank",
+      "There is no difference — they show the same information"
+    ],
+    "answer": 0,
+    "explanation": "A cash flow forecast predicts future cash inflows and outflows. A profit and loss account records actual revenues and costs to show whether the business made a profit or loss over a period."
+  },
+  {
+    "id": 20,
+    "topic": "Finance",
+    "question": "What is 'gross profit'?",
+    "options": [
+      "Total revenue minus all business expenses",
+      "Total revenue minus the cost of goods sold",
+      "The total amount of money received from sales",
+      "Profit after tax has been deducted"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit = Revenue − Cost of Goods Sold (COGS). It shows how much profit is made before deducting operating expenses like rent, wages, and marketing."
+  },
+  {
+    "id": 21,
+    "topic": "Finance",
+    "question": "What does 'break-even' mean for a business?",
+    "options": [
+      "When the business makes its highest profit",
+      "When total revenue equals total costs — the business makes neither profit nor loss",
+      "When the business has paid off all its debts",
+      "When a business sells the minimum number of units required by law"
+    ],
+    "answer": 1,
+    "explanation": "The break-even point is where total revenue equals total costs. At this point the business makes no profit or loss. Selling more than the break-even quantity generates profit."
+  },
+  {
+    "id": 22,
+    "topic": "Finance",
+    "question": "What is the formula for break-even output?",
+    "options": [
+      "Fixed Costs ÷ (Selling Price − Variable Cost per unit)",
+      "Total Revenue ÷ Total Costs",
+      "Selling Price × Number of Units Sold",
+      "Variable Costs ÷ Fixed Costs"
+    ],
+    "answer": 0,
+    "explanation": "Break-even output = Fixed Costs ÷ Contribution per unit, where Contribution per unit = Selling Price − Variable Cost per unit."
+  },
+  {
+    "id": 23,
+    "topic": "Influences on Business",
+    "question": "How can a rise in interest rates affect businesses?",
+    "options": [
+      "It makes borrowing cheaper, encouraging investment",
+      "It increases the cost of borrowing, which can reduce investment and consumer spending",
+      "It has no effect on business activity",
+      "It automatically increases consumer confidence"
+    ],
+    "answer": 1,
+    "explanation": "Higher interest rates increase the cost of loans for businesses and consumers. Businesses may delay investment; consumers may spend less, reducing demand for products and services."
+  },
+  {
+    "id": 24,
+    "topic": "Influences on Business",
+    "question": "What is the impact of high unemployment on a business?",
+    "options": [
+      "Wages tend to rise because workers have more bargaining power",
+      "Businesses may find it easier to recruit staff and may be able to pay lower wages",
+      "Consumer spending always increases during high unemployment",
+      "All businesses benefit equally from high unemployment"
+    ],
+    "answer": 1,
+    "explanation": "High unemployment means more people are looking for work. Businesses can often recruit more easily and may pay lower wages due to reduced worker bargaining power. However, consumer spending typically falls."
+  },
+  {
+    "id": 25,
+    "topic": "Influences on Business",
+    "question": "What is 'consumer confidence' and why does it matter to businesses?",
+    "options": [
+      "How confident businesses are about future profits",
+      "How optimistic consumers feel about the economy, affecting their willingness to spend",
+      "The level of trust consumers have in a specific brand",
+      "A government measure of how many people are employed"
+    ],
+    "answer": 1,
+    "explanation": "Consumer confidence reflects how optimistic people feel about their financial future. High confidence leads to more spending, boosting business revenue. Low confidence causes people to save rather than spend, reducing demand."
+  }
+]
